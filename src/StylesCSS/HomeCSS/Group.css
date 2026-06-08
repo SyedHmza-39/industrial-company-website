@@ -1,0 +1,239 @@
+.Group-section {
+    padding: 8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    flex-direction: column;
+}
+
+.Group-section > h2 {
+    width: 70%;
+    color: #081624;
+    font-size: 38px;
+    line-height: 46px;
+    font-weight: 200;
+    text-align: center;
+}
+
+.Group-section > p {
+    color: RGB(113, 128, 144);
+    font-size: 18px;
+    line-height: 36px;
+    font-weight: 400;
+    width: 65%;
+    text-align: center;
+}
+
+.Group-section .Group-img-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6rem;
+    flex-wrap: wrap;
+}
+
+.Group-section .Group-img-container img {
+    filter: grayscale(100%);
+    object-fit: contain;
+    cursor: pointer;
+    transition: all 0.5s ease;
+    max-width: 100%;
+    height: auto;
+}
+
+.Group-section .Group-img-container img:hover {
+    filter: grayscale(0%);
+}
+
+/* Large Desktop (1200px - 1440px) */
+@media screen and (max-width: 1440px) {
+    .Group-section {
+        padding: 7rem 6rem;
+    }
+
+    .Group-section > h2 {
+        width: 75%;
+        font-size: 36px;
+        line-height: 44px;
+    }
+
+    .Group-section > p {
+        width: 70%;
+        font-size: 17px;
+        line-height: 34px;
+    }
+
+    .Group-section .Group-img-container {
+        gap: 5rem;
+    }
+}
+
+/* Desktop (1024px - 1200px) */
+@media screen and (max-width: 1200px) {
+    .Group-section {
+        padding: 6rem 4rem;
+        gap: 2.5rem;
+    }
+
+    .Group-section > h2 {
+        width: 80%;
+        font-size: 34px;
+        line-height: 42px;
+    }
+
+    .Group-section > p {
+        width: 75%;
+        font-size: 16px;
+        line-height: 32px;
+    }
+
+    .Group-section .Group-img-container {
+        gap: 4rem;
+    }
+
+    .Group-section .Group-img-container img {
+        max-width: 150px;
+    }
+}
+
+/* Tablet (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .Group-section {
+        padding: 5rem 3rem;
+        gap: 2rem;
+    }
+
+    .Group-section > h2 {
+        width: 85%;
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .Group-section > p {
+        width: 80%;
+        font-size: 15px;
+        line-height: 30px;
+    }
+
+    .Group-section .Group-img-container {
+        gap: 3rem;
+    }
+
+    .Group-section .Group-img-container img {
+        max-width: 130px;
+    }
+}
+
+/* Small Tablet (600px - 768px) */
+@media screen and (max-width: 768px) {
+    .Group-section {
+        padding: 4rem 2rem;
+        gap: 2rem;
+    }
+
+    .Group-section > h2 {
+        width: 90%;
+        font-size: 26px;
+        line-height: 34px;
+    }
+
+    .Group-section > p {
+        width: 85%;
+        font-size: 14px;
+        line-height: 28px;
+    }
+
+    .Group-section .Group-img-container {
+        gap: 2.5rem;
+    }
+
+    .Group-section .Group-img-container img {
+        max-width: 120px;
+    }
+}
+
+/* Mobile (480px - 600px) */
+@media screen and (max-width: 600px) {
+    .Group-section {
+        padding: 3rem 1.5rem;
+        gap: 1.8rem;
+    }
+
+    .Group-section > h2 {
+        width: 95%;
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .Group-section > p {
+        width: 90%;
+        font-size: 13px;
+        line-height: 26px;
+    }
+
+    .Group-section .Group-img-container {
+        gap: 2rem;
+    }
+
+    .Group-section .Group-img-container img {
+        max-width: 100px;
+    }
+}
+
+/* Small Mobile (below 480px) */
+@media screen and (max-width: 480px) {
+    .Group-section {
+        padding: 2.5rem 1rem;
+        gap: 1.5rem;
+    }
+
+    .Group-section > h2 {
+        width: 100%;
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .Group-section > p {
+        width: 95%;
+        font-size: 12px;
+        line-height: 24px;
+    }
+
+    .Group-section .Group-img-container {
+        gap: 1.5rem;
+        flex-direction: column;
+    }
+
+    .Group-section .Group-img-container img {
+        max-width: 120px;
+    }
+}
+
+/* Extra Small Mobile (below 360px) */
+@media screen and (max-width: 360px) {
+    .Group-section {
+        padding: 2rem 0.8rem;
+        gap: 1.2rem;
+    }
+
+    .Group-section > h2 {
+        width: 100%;
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .Group-section > p {
+        width: 100%;
+        font-size: 11px;
+        line-height: 22px;
+    }
+
+    .Group-section .Group-img-container {
+        gap: 1.2rem;
+    }
+
+    .Group-section .Group-img-container img {
+        max-width: 100px;
+    }
+}

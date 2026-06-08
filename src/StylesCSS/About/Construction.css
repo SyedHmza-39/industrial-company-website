@@ -1,0 +1,220 @@
+.construction-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 60vh;
+    padding: 2rem 1rem;
+}
+
+.construction-section-left {
+    width: 50%;
+    min-width: 50%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+.construction-section-left img {
+   
+    width: 65%;
+    min-width: 65%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.construction-section-right {
+    width: 50%;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 3rem;
+    padding: 0 2rem;
+}
+
+.construction-section-right h2 {
+    font-weight: 300;
+    font-size: 38px;
+    color: #3a4753;
+}
+
+.construction-section-right p {
+    font-size: 14px;
+    color: #718090;
+    line-height: 2rem;
+    width: 70%;
+}
+
+/* Large Desktop (1200px - 1440px) */
+@media screen and (max-width: 1440px) {
+    .construction-section-right {
+        gap: 2.5rem;
+        padding: 0 1.5rem;
+    }
+
+    .construction-section-right h2 {
+        font-size: 36px;
+    }
+
+    .construction-section-right p {
+        width: 75%;
+    }
+}
+
+/* Desktop (1024px - 1200px) */
+@media screen and (max-width: 1200px) {
+    .construction-section {
+        height: auto;
+        min-height: 55vh;
+        padding: 2rem 1.5rem;
+    }
+
+    .construction-section-right {
+        gap: 2rem;
+        padding: 0 1.5rem;
+    }
+
+    .construction-section-right h2 {
+        font-size: 34px;
+    }
+
+    .construction-section-right p {
+        font-size: 13px;
+        line-height: 1.9rem;
+        width: 80%;
+    }
+}
+
+/* Tablet (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .construction-section {
+        height: auto;
+        min-height: 50vh;
+        padding: 2rem 1.5rem;
+    }
+
+    .construction-section-right {
+        gap: 1.8rem;
+        padding: 0 1rem;
+    }
+
+    .construction-section-right h2 {
+        font-size: 30px;
+    }
+
+    .construction-section-right p {
+        font-size: 13px;
+        line-height: 1.8rem;
+        width: 85%;
+    }
+}
+
+/* Small Tablet (600px - 768px) */
+@media screen and (max-width: 768px) {
+    .construction-section {
+        flex-direction: column;
+        height: auto;
+        min-height: auto;
+        padding: 2rem 1rem;
+        gap: 2rem;
+    }
+
+    .construction-section-left {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .construction-section-right {
+        width: 100%;
+        gap: 1.5rem;
+        padding: 0 1rem;
+        align-items: center;
+        text-align: center;
+    }
+
+    .construction-section-right h2 {
+        font-size: 28px;
+    }
+
+    .construction-section-right p {
+        font-size: 13px;
+        line-height: 1.8rem;
+        width: 90%;
+    }
+}
+
+/* Mobile (480px - 600px) */
+@media screen and (max-width: 600px) {
+    .construction-section {
+        padding: 1.5rem 1rem;
+        gap: 1.5rem;
+    }
+
+    .construction-section-left {
+        width: 100%;
+    }
+
+    .construction-section-right {
+        width: 100%;
+        gap: 1.2rem;
+        padding: 0 0.5rem;
+    }
+
+    .construction-section-right h2 {
+        font-size: 26px;
+    }
+
+    .construction-section-right p {
+        font-size: 12px;
+        line-height: 1.7rem;
+        width: 95%;
+    }
+}
+
+/* Small Mobile (below 480px) */
+@media screen and (max-width: 480px) {
+    .construction-section {
+        padding: 1.5rem 0.8rem;
+        gap: 1.2rem;
+    }
+
+    .construction-section-right {
+        gap: 1rem;
+    }
+
+    .construction-section-right h2 {
+        font-size: 24px;
+    }
+
+    .construction-section-right p {
+        font-size: 11px;
+        line-height: 1.6rem;
+        width: 100%;
+    }
+}
+
+/* Extra Small Mobile (below 360px) */
+@media screen and (max-width: 360px) {
+    .construction-section {
+        padding: 1.2rem 0.6rem;
+        gap: 1rem;
+    }
+
+    .construction-section-right {
+        gap: 0.8rem;
+    }
+
+    .construction-section-right h2 {
+        font-size: 22px;
+    }
+
+    .construction-section-right p {
+        font-size: 10px;
+        line-height: 1.5rem;
+        width: 100%;
+    }
+}

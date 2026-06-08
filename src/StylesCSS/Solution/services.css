@@ -1,0 +1,154 @@
+.services-section {
+    padding: 6rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.services-section h2 {
+    font-weight: 300;
+    line-height: 1.3;
+    color: #081624;
+    font-size: 38px;
+    width: 60%;
+    text-align: center;
+}
+
+.services-conyainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 60%;
+    gap: 1.5rem;
+}
+
+/* Large Desktop (1200px - 1440px) */
+@media screen and (max-width: 1440px) {
+    .services-section {
+        padding: 5.5rem 1rem;
+    }
+
+    .services-section h2 {
+        font-size: 36px;
+        width: 65%;
+    }
+
+    .services-conyainer {
+        width: 65%;
+    }
+}
+
+/* Desktop (1024px - 1200px) */
+@media screen and (max-width: 1200px) {
+    .services-section {
+        padding: 5rem 1.5rem;
+        gap: 2.5rem;
+    }
+
+    .services-section h2 {
+        font-size: 34px;
+        width: 70%;
+    }
+
+    .services-conyainer {
+        width: 75%;
+        gap: 1.3rem;
+    }
+}
+
+/* Tablet (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .services-section {
+        padding: 4rem 1.5rem;
+        gap: 2rem;
+    }
+
+    .services-section h2 {
+        font-size: 30px;
+        width: 75%;
+    }
+
+    .services-conyainer {
+        width: 85%;
+        gap: 1.2rem;
+    }
+}
+
+/* Small Tablet (600px - 768px) */
+@media screen and (max-width: 768px) {
+    .services-section {
+        padding: 3.5rem 1rem;
+        gap: 2rem;
+    }
+
+    .services-section h2 {
+        font-size: 28px;
+        width: 85%;
+        line-height: 1.4;
+    }
+
+    .services-conyainer {
+        width: 90%;
+        gap: 1.2rem;
+    }
+}
+
+/* Mobile (480px - 600px) */
+@media screen and (max-width: 600px) {
+    .services-section {
+        padding: 3rem 1rem;
+        gap: 1.8rem;
+    }
+
+    .services-section h2 {
+        font-size: 26px;
+        width: 90%;
+        line-height: 1.4;
+    }
+
+    .services-conyainer {
+        width: 95%;
+        gap: 1rem;
+    }
+}
+
+/* Small Mobile (below 480px) */
+@media screen and (max-width: 480px) {
+    .services-section {
+        padding: 2.5rem 0.8rem;
+        gap: 1.5rem;
+    }
+
+    .services-section h2 {
+        font-size: 24px;
+        width: 95%;
+        line-height: 1.3;
+    }
+
+    .services-conyainer {
+        width: 100%;
+        gap: 1rem;
+    }
+}
+
+/* Extra Small Mobile (below 360px) */
+@media screen and (max-width: 360px) {
+    .services-section {
+        padding: 2rem 0.6rem;
+        gap: 1.2rem;
+    }
+
+    .services-section h2 {
+        font-size: 22px;
+        width: 100%;
+        line-height: 1.3;
+    }
+
+    .services-conyainer {
+        width: 100%;
+        gap: 0.8rem;
+    }
+}

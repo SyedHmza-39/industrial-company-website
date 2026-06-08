@@ -1,0 +1,211 @@
+.PageTopSector-section {
+    background-image: url("https://preview.colorlib.com/theme/industryinc/img/page-top-bg/1.jpg.webp");
+    width: 100%;
+    height: 38vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem 1rem;
+}
+
+.PageTopSector-section h2 {
+    font-weight: 300;
+    color: #fff;
+    font-size: 50px;
+    text-align: center;
+}
+
+.PageTopSector-section p {
+    width: 40%;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.PageTopSector-section button {
+    display: inline-block;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 186px;
+    padding: 23px 47px;
+    text-transform: uppercase;
+    background: #ffc000;
+    color: #fff;
+    line-height: normal;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.PageTopSector-section button:hover {
+    background: #e6ac00;
+}
+
+/* Large Desktop (1200px - 1440px) */
+@media screen and (max-width: 1440px) {
+    .PageTopSector-section h2 {
+        font-size: 46px;
+    }
+
+    .PageTopSector-section p {
+        width: 45%;
+        font-size: 17px;
+    }
+}
+
+/* Desktop (1024px - 1200px) */
+@media screen and (max-width: 1200px) {
+    .PageTopSector-section {
+        height: auto;
+        min-height: 38vh;
+        gap: 1.8rem;
+    }
+
+    .PageTopSector-section h2 {
+        font-size: 42px;
+    }
+
+    .PageTopSector-section p {
+        width: 50%;
+        font-size: 16px;
+    }
+
+    .PageTopSector-section button {
+        padding: 20px 40px;
+        font-size: 13px;
+        min-width: 170px;
+    }
+}
+
+/* Tablet (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .PageTopSector-section {
+        min-height: 35vh;
+        gap: 1.5rem;
+        padding: 2rem 1.5rem;
+    }
+
+    .PageTopSector-section h2 {
+        font-size: 38px;
+    }
+
+    .PageTopSector-section p {
+        width: 60%;
+        font-size: 15px;
+    }
+
+    .PageTopSector-section button {
+        padding: 18px 35px;
+        font-size: 13px;
+        min-width: 160px;
+    }
+}
+
+/* Small Tablet (600px - 768px) */
+@media screen and (max-width: 768px) {
+    .PageTopSector-section {
+        min-height: 32vh;
+        gap: 1.5rem;
+        padding: 2rem 1rem;
+    }
+
+    .PageTopSector-section h2 {
+        font-size: 34px;
+    }
+
+    .PageTopSector-section p {
+        width: 70%;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .PageTopSector-section button {
+        padding: 16px 32px;
+        font-size: 12px;
+        min-width: 150px;
+    }
+}
+
+/* Mobile (480px - 600px) */
+@media screen and (max-width: 600px) {
+    .PageTopSector-section {
+        min-height: 30vh;
+        gap: 1.2rem;
+        padding: 1.5rem 1rem;
+    }
+
+    .PageTopSector-section h2 {
+        font-size: 30px;
+    }
+
+    .PageTopSector-section p {
+        width: 85%;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .PageTopSector-section button {
+        padding: 15px 30px;
+        font-size: 12px;
+        min-width: 140px;
+    }
+}
+
+/* Small Mobile (below 480px) */
+@media screen and (max-width: 480px) {
+    .PageTopSector-section {
+        min-height: 28vh;
+        gap: 1rem;
+        padding: 1.5rem 0.8rem;
+    }
+
+    .PageTopSector-section h2 {
+        font-size: 26px;
+    }
+
+    .PageTopSector-section p {
+        width: 90%;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .PageTopSector-section button {
+        padding: 14px 28px;
+        font-size: 11px;
+        min-width: 130px;
+    }
+}
+
+/* Extra Small Mobile (below 360px) */
+@media screen and (max-width: 360px) {
+    .PageTopSector-section {
+        min-height: 26vh;
+        gap: 0.8rem;
+        padding: 1.2rem 0.6rem;
+    }
+
+    .PageTopSector-section h2 {
+        font-size: 24px;
+    }
+
+    .PageTopSector-section p {
+        width: 95%;
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .PageTopSector-section button {
+        padding: 12px 24px;
+        font-size: 10px;
+        min-width: 120px;
+        width: 90%;
+        max-width: 200px;
+    }
+}

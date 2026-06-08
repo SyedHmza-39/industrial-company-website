@@ -1,0 +1,378 @@
+.TeamSection-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 3rem;
+    padding: 6rem 1rem;
+}
+
+.TeamSection-section h2 {
+    font-weight: 300;
+    font-size: 38px;
+    color: #081624;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.TeamSection-section p {
+    width: 45%;
+    font-size: 18px;
+    text-align: center;
+    color: #718090;
+    line-height: 2;
+}
+
+.TeamSection-down {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 1400px;
+    padding: 0 1rem;
+}
+
+.TeamSection-con {
+    width: 28%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.TeamSection-con:hover {
+    box-shadow: 0px 0px 10px rgb(48, 47, 47);
+    transform: scale(1.05);
+}
+
+.TeamSection-con img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.TeamSection-con h3 {
+    margin-top: 2rem;
+    font-size: 20px;
+    color: #081624;
+    text-align: center;
+}
+
+.TeamSection-con p {
+    font-size: 14px;
+    color: #718090;
+    line-height: 2;
+    text-align: center;
+    width: 100%;
+}
+
+.TeamSection-con button {
+    display: inline-block;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 186px;
+    padding: 23px 47px;
+    text-transform: uppercase;
+    background: #ffc000;
+    color: #fff;
+    line-height: normal;
+    cursor: pointer;
+    text-align: center;
+    margin: 2rem 0;
+    transition: all 0.3s ease;
+}
+
+.TeamSection-con button:hover {
+    background: #e6ac00;
+}
+
+/* Large Desktop (1200px - 1440px) */
+@media screen and (max-width: 1440px) {
+    .TeamSection-section {
+        padding: 5rem 1rem;
+    }
+
+    .TeamSection-section h2 {
+        font-size: 36px;
+    }
+
+    .TeamSection-section p {
+        width: 50%;
+        font-size: 17px;
+    }
+
+    .TeamSection-con {
+        width: 30%;
+    }
+}
+
+/* Desktop (1024px - 1200px) */
+@media screen and (max-width: 1200px) {
+    .TeamSection-section {
+        padding: 4.5rem 1rem;
+        gap: 2.5rem;
+    }
+
+    .TeamSection-section h2 {
+        font-size: 34px;
+    }
+
+    .TeamSection-section p {
+        width: 55%;
+        font-size: 16px;
+    }
+
+    .TeamSection-down {
+        gap: 1.8rem;
+    }
+
+    .TeamSection-con {
+        width: 30%;
+    }
+
+    .TeamSection-con h3 {
+        font-size: 19px;
+        margin-top: 1.5rem;
+    }
+
+    .TeamSection-con p {
+        font-size: 13px;
+    }
+
+    .TeamSection-con button {
+        padding: 20px 40px;
+        min-width: 170px;
+        font-size: 13px;
+        margin: 1.5rem 0;
+    }
+}
+
+/* Tablet (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .TeamSection-section {
+        padding: 4rem 1.5rem;
+        gap: 2rem;
+    }
+
+    .TeamSection-section h2 {
+        font-size: 30px;
+    }
+
+    .TeamSection-section p {
+        width: 65%;
+        font-size: 15px;
+    }
+
+    .TeamSection-down {
+        gap: 1.5rem;
+    }
+
+    .TeamSection-con {
+        width: 45%;
+    }
+
+    .TeamSection-con:hover {
+        transform: scale(1.03);
+    }
+
+    .TeamSection-con h3 {
+        font-size: 18px;
+        margin-top: 1.5rem;
+    }
+
+    .TeamSection-con p {
+        font-size: 13px;
+    }
+
+    .TeamSection-con button {
+        padding: 18px 35px;
+        min-width: 160px;
+        font-size: 12px;
+        margin: 1.5rem 0;
+    }
+}
+
+/* Small Tablet (600px - 768px) */
+@media screen and (max-width: 768px) {
+    .TeamSection-section {
+        padding: 3rem 1rem;
+        gap: 2rem;
+    }
+
+    .TeamSection-section h2 {
+        font-size: 28px;
+    }
+
+    .TeamSection-section p {
+        width: 75%;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .TeamSection-down {
+        gap: 1.5rem;
+    }
+
+    .TeamSection-con {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .TeamSection-con:hover {
+        transform: scale(1.02);
+    }
+
+    .TeamSection-con h3 {
+        font-size: 18px;
+        margin-top: 1.2rem;
+    }
+
+    .TeamSection-con p {
+        font-size: 13px;
+    }
+
+    .TeamSection-con button {
+        padding: 16px 32px;
+        min-width: 150px;
+        font-size: 12px;
+        margin: 1.5rem 0;
+    }
+}
+
+/* Mobile (480px - 600px) */
+@media screen and (max-width: 600px) {
+    .TeamSection-section {
+        padding: 2.5rem 1rem;
+        gap: 1.8rem;
+    }
+
+    .TeamSection-section h2 {
+        font-size: 26px;
+    }
+
+    .TeamSection-section p {
+        width: 85%;
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .TeamSection-down {
+        gap: 1.5rem;
+    }
+
+    .TeamSection-con {
+        width: 100%;
+    }
+
+    .TeamSection-con h3 {
+        font-size: 17px;
+        margin-top: 1rem;
+    }
+
+    .TeamSection-con p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .TeamSection-con button {
+        padding: 15px 30px;
+        min-width: 140px;
+        font-size: 11px;
+        margin: 1.2rem 0;
+        width: 90%;
+        max-width: 250px;
+    }
+}
+
+/* Small Mobile (below 480px) */
+@media screen and (max-width: 480px) {
+    .TeamSection-section {
+        padding: 2rem 0.8rem;
+        gap: 1.5rem;
+    }
+
+    .TeamSection-section h2 {
+        font-size: 24px;
+    }
+
+    .TeamSection-section p {
+        width: 90%;
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .TeamSection-down {
+        gap: 1.2rem;
+        padding: 0 0.5rem;
+    }
+
+    .TeamSection-con {
+        width: 100%;
+    }
+
+    .TeamSection-con:hover {
+        transform: scale(1.01);
+    }
+
+    .TeamSection-con h3 {
+        font-size: 16px;
+        margin-top: 1rem;
+    }
+
+    .TeamSection-con p {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    .TeamSection-con button {
+        padding: 14px 28px;
+        min-width: 130px;
+        font-size: 11px;
+        margin: 1rem 0;
+        width: 95%;
+    }
+}
+
+/* Extra Small Mobile (below 360px) */
+@media screen and (max-width: 360px) {
+    .TeamSection-section {
+        padding: 1.8rem 0.6rem;
+        gap: 1.2rem;
+    }
+
+    .TeamSection-section h2 {
+        font-size: 22px;
+    }
+
+    .TeamSection-section p {
+        width: 95%;
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .TeamSection-down {
+        gap: 1rem;
+    }
+
+    .TeamSection-con h3 {
+        font-size: 15px;
+        margin-top: 0.8rem;
+    }
+
+    .TeamSection-con p {
+        font-size: 10px;
+    }
+
+    .TeamSection-con button {
+        padding: 12px 24px;
+        min-width: 120px;
+        font-size: 10px;
+        margin: 0.8rem 0;
+        width: 100%;
+    }
+}
